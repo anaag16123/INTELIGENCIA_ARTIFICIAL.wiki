@@ -21,12 +21,12 @@ S:Sensors: Instrucciones dadas por el usuario , imágenes adjuntadas por el usua
 **4. Clasificación del entorno:**
 Complete la siguiente tabla y justifique brevemente cada respuesta.
 
-| Propiedad                | Clasificación | Justificación |
-| Observable total/parcial | Parcial       | El agente solamente ve el prompt del usuario |
-| Determinista             | No            | Puede que la imagen no se genere completamente igual |
-| Episódico                | Si            | Cada instrucción que se envía es independiente de la anterior |
-| Estático                 | Si            | El entorno no cambia mientras el agente realiza la generación de la imagen |
-| Discreto                 | No            | El agente trabaja con variedad de colores y píxeles |
+| Propiedad                | Clasificación | Justificación                                                                                             |
+| Observable total/parcial | Parcial       | El agente solamente ve el prompt del usuario                                                              |
+| Determinista             | No            | Puede que la imagen no se genere completamente igual                                                      |
+| Episódico                | Si            | Cada instrucción que se envía es independiente de la anterior                                             |
+| Estático                 | Si            | El entorno no cambia mientras el agente realiza la generación de la imagen                                |
+| Discreto                 | No            | El agente trabaja con variedad de colores y píxeles                                                       |
 | Conocido                 | Si            | El agente sabe que si accede a una de sus herramientas correctamente puede cumplir con ese prompt enviado |
 
 **5. ¿Qué tipo de programa de agente creen que es?**
